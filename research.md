@@ -197,3 +197,14 @@
 
 ## RKLB Q3 2026（11/9 盘后）
 - 营收 $267.8M（+72.7%）；GAAP 净亏 $79.7M；积压 $3.57B（环比 +52%，在册发射 117 次）；Q4 指引营收 $270–290M、GAAP 毛利率 34–36%。Neutron 首飞「不早于 2027」。Q3 ATM 增发约 $23.8 亿用于收购 Iridium，前三季累计约 $39 亿；Q4 加权股数指引 6.81 亿（Q3 6.52 亿）。来源：https://finsee.ai/earnings/rklb/2026/q3/en/
+
+## 2026-12-01 月度复盘新信息（Opus）
+- NVDA Q3 FY27（11/17）：营收 $115.8B（+103%，自家指引 $108B），数据中心 $107.6B，Q4 指引 $130B；财报后跌超 10%，主因董事长对 CEO 继任时间表含糊，11/19 收 $145.98，11/27 约 $150.5。来源：https://www.guru3d.com/story/nvidia-q3-fy2027-usd-1158-billion-revenue-data-center-usd-1076-billion-usd-130-billion-q4/ ；https://finance.yahoo.com/markets/stocks/article/the-post-earnings-slide-in-nvidia-stock-is-getting-uglier-by-the-day-112801786.html
+- ORCL：11/20 随 AI 股跌 8.5%；有报道称新增债务买 AI 芯片、披露 OpenAI 收入；11/24「资金已全部落实」声明后 +12%；11/27 约 $107.3。FQ2 财报预计 12/10（未确认）。来源：https://journalarta.com/en/2026/11/28/oracle-shares-jump-to-107-30-as-broader-market-climbs/ ；https://www.tradingkey.com/analysis/stocks/us-stocks/262319819-oracle-jumps-12-percent-fully-funded-pledge-orcl-114-25-pivot-november-24-2026-tradingkey
+- GOOGL：本周 52 周低 $260.69，11/27 收 $272.44（较 10/28 低 15%）；今年资本开支 $195–205B，2027 更多；Q3 自由现金流 -$9B。来源：https://www.fool.com/investing/2026/11/28/alphabet-stock-near-52-week-low-why-i-d-buy-the-dip/
+- RKLB：11/25 跌到 ~$43（一年低），11/27 ~$50.9，11/30 盘中 ~$55；Neutron 首飞 2027 或更晚（一级箭体油箱前穹顶缺陷），单发价 $55M→$70M。来源：https://www.fool.com/investing/2026/11/26/rocket-lab-stock-just-fell-to-its-lowest-price-in-about-a-year-is-it-a-buy-now/ ；https://stocktwits.com/news-articles/markets/equity/rklb-stock-q3-earnings-miss-neutron-70m-new-buyers-face-2030s-wait/cNGuRxJR97X
+- BILI Q3（11/24）：营收 83.2 亿元（+8%），广告 30.9 亿（+20%），净利 5.04 亿，EPS 超预期。来源：https://www.sec.gov/Archives/edgar/data/0001723690/000119312526476698/d115891dex991.htm
+- DIS FQ4（11/17）：调整后 EPS $1.77（预期 $1.68），FY27 EPS 双位数增长，股息 +33% 至 $2.00，回购 ~$9B。来源：https://247wallst.com/cards/disney-q4-2026-earnings-dis-01m7mmpfsncp9mx2rz2b14krtq
+- SNDK：11 月 8拆1，较 7 月高点跌约 60%；拆股后约 $90（日期未确认）。TrendForce 11/19：Q4 NAND 合约价涨幅下调至 8–13%，2027Q1 0~-5%，Q2 起全面下行；512Gb TLC 晶圆现货三周 -23%。来源：https://www.trendforce.com/presscenter/news/20261119-13314.html ；https://nai500.com/blog/2026/11/sandisks-8-for-1-split-arrives-with-stock-down-60-from-july-highs/
+- SPCX：11/27 约 $133.6；12/8 解禁最多约 7.98 亿股（约 5.9% 流通股）。来源：https://www.tikr.com/blog/will-798-million-unlocked-spacex-shares-on-december-8-swamp-starships-catch
+- 宏观：10 月 CPI +0.4% 月率（核心 +0.3%）；10 月核心 PCE 3.3%；FOMC 12/9 加 25bp 概率 ~99%（利率 3.75–4.00%，主席 Warsh）；10 年期 4.85%；WTI 11 月 -21% 至 $82.4、布伦特 $95.7；BTC 11 月 -23.6% 至 ~$59.3k（11/21 低于 $56k）；美元兑日元 ~160。来源：https://stockanalysis.com/news/us-cpi-rises-october-2026/ ；https://eurasiabusinessnews.com/2026/11/30/crypto-market-today-november-30-2026-bitcoin-ends-its-worst-month-since-2022-below-60000/ ；https://stock.quant-labs.workers.dev/en/stock-market-today/2026-11-28
