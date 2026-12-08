@@ -24,6 +24,12 @@
 - 来源：[The Right Trader](https://therighttrader.com/earnings-calendar/googl)
 
 ## ORCL 甲骨文
+### 2026-12-08 跌破 $100、财报日确认（Opus）
+- 收盘：12/3 $107.69 → 12/4 $97.50（-9.5%，2023/5 以来最低；年内 -50%）→ 12/7 $94.80（盘中 $92.27，52 周新低）。
+- 12/4 跌因：WSJ 报道 OpenAI 第四季收入未达内部目标（甲骨文是其主要算力供应商）；5 年期 CDS 创纪录 3.85%，2031 年到期债收益率 8.47%，S&P 评级 BBB-（距垃圾级一档）。12/7 随芯片股下跌，无公司新消息。
+- FQ2 财报确认：美东 12/14（周一）盘后，电话会 16:00 CT（日本 12/15 早 7:00）。看点：营收增速是否在 30–34% 指引内、云增速 65–71%、资本开支与自由现金流、11 月股票和票据发行规模、FY27 营收 ≥$90B / EPS $8.10 是否维持、RPO 及 12 个月内转化。
+- 来源：https://financefeeds.com/oracle-orcl-stock-95-tuesday-q2-results-set-for-december-14-bull-108-bear-86/ ；https://stockanalysis.com/news/oracle-worst-year-since-2001-debt-costs-record/ ；https://news.ifyouspent.com/en/news/oracle-earnings-what-to-watch-december-2026 ；https://www.tradingview.com/news/prnewswire:8f9fbc54aaf17:0-oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement/
+
 ### 2026-10-28 投资者日（10/30 收 $130.67）
 - 预计 FY28 下半年自由现金流转正，FY29 目标 ≥$30B；到 FY2030 新增融资封顶 $20B（股权 $10B + 债务 $10B）；重申 FY27 营收 ≥$90B。当天 +10.7%，之后随芯片股回落。
 - 判断：降低了"无限增发"担忧，买入理由更稳；仍超上限，不加。
@@ -42,7 +48,14 @@
 - 结论：短期最大催化剂推迟；公司不缺钱。占比过高，减到 10%。
 - 来源：[TIKR](https://www.tikr.com/blog/rocket-lab-stock-falls-neutron-launch-delay)、[days.to](https://days.to/when-is/rocket-lab-earnings)
 
-## SPCX SpaceX（2026-10-21，约$160）
+## SPCX SpaceX
+### 2026-12-08 180 天锁定期解禁（Opus）
+- 解禁：12/8 收盘后最多约 7.976 亿股可卖（约占总股本 6%，约 $1,050 亿），12/9 起为首个可卖交易日；之后约 40% 股份可流通，马斯克约 64 亿股锁到 2027/6/12；下一批约 3.5 亿股在 Q4 财报后两个交易日。截至 12/8 未见大股东减持披露（"可卖≠会卖"）。
+- 股价：12/4 收 $132.01（-4.85%）；12/7 特斯拉合并谈判因价格破裂，SPCX 收低（约 $128）；12/8 盘中约 $131.8–135（+3~5%），低于/接近 IPO 价 $135。30 日均量约 1.08 亿股。支撑 $118.76（11 月底低点）、$105.82；52 周 $104.83–225.64。往次解禁：8/6 先跌后涨，8/20 -5.6%。
+- 经营：Q3 营收 $14.6B（+161%，含 2 月并入的 xAI），经营利润 $2.8B；资本开支 $19.6B vs 经营现金流约 $9.6B，Q4 资本开支指引 $35–40B（AI 算力）。估值约 $1.79T。纽约时报起诉其 AI 部门（Grok）。合并特斯拉不成，AI 部门将独立融资。
+- 来源：https://www.tradingkey.com/analysis/stocks/us-stocks/262337369-spacex-stock-180-day-lockup-december-8-spcx-118-76-support-december-7-2026-tradingkey ；https://protos.com/spacex-trades-below-ipo-and-unlocks-another-100-billion-tonight/ ；https://247wallst.com/investing/2026/12/08/spacex-is-up-3-as-tesla-extends-its-slide-after-merger-talks-collapsed-the-future-funds-gary-black-says-spacex-rightfully-struggled-to-pay-teslas-premium/ ；https://startupfortune.com/spacex-lockup-ends-tonight-with-7976-million-shares-free-to-sell-after-tesla-talks-collapse/
+
+### 2026-10-21（约$160）
 - 2026/6/11 以 $135 IPO（募资 $75B，估值约 $1.75T），首日后最高 $225.64，8月低点 $104.83。7/7 纳入纳指100。
 - 2025 年营收 $18.67B、净亏 $4.94B；市销率超 100 倍。分析师目标中位数 $225。
 - 解禁：8/6 第一批（股价反而涨）、9月与10–11月员工批次、**12/8 180天全面解禁**（流通约66%）；马斯克股份 2027/6 解禁。
